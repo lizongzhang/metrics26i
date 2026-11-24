@@ -314,7 +314,7 @@ date-format: "YYYY-MM-DD"
 
 # 小组汇报(第15-16周)
 
-<img src="img/link.png" style="width: 24px; height: 24px;margin-right: 10px">[小组汇报要求](https://lizongzhang.github.io/emetrics26/pre.html){target="_blank"}
+<img src="img/link.png" style="width: 24px; height: 24px;margin-right: 10px">[小组汇报要求](https://lizongzhang.github.io/metrics26i/pre.html){target="_blank"}
 
 # 学生习作演示文稿
 
